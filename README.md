@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyiceberg للغة APL
 
 جداول Iceberg. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyiceberg`.
